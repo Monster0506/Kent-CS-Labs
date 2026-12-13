@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our story | RYUG</title>
+  <link rel="icon" href="images/gift.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script src="js/shop.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="container storefront" aria-label="Main">
+      <a class="brand" href="welcome.html"><span class="icon gift" aria-hidden="true"></span>RYUG</a>
+      <div class="links">
+        <a href="welcome.html">Welcome</a>
+        <a href="shop.html">Shop gifts</a>
+        <a href="history.html" aria-current="page">Our story</a>
+        <a href="discount.html">Get a discount</a>
+      </div>
+      <a href="index.html"><span class="icon user" aria-hidden="true"></span>Log in</a>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="row justify-content-evenly gy-12">
+      <div class="lg:col-6">
+        <h1>Our <em>story.</em></h1>
+        <button type="button" class="text-link" id="scroll" aria-controls="story" aria-pressed="false">Start scrolling</button>
+        <div id="story" tabindex="0" role="region" aria-label="Store history. Select the text to start or pause scrolling.">
+          <p>RYUG started in 2018 with a folding table at a weekend market in Kent, Ohio. People brought us gifts they had never used, and other shoppers were happy to take them home.</p>
+          <p>Within a few months, the table had grown into a full stall with regular customers. In 2021, we signed a lease on our first storefront and moved indoors.</p>
+          <p>Today we take in ceramics, figurines, jars and other decorative gifts. We inspect each piece for damage, clean it and set a price. Most items sell for under $30.</p>
+          <p>We do not buy from wholesalers. Everything on our shelves was a gift first, which is why the selection changes every week.</p>
+          <p>If you have a gift you will never use, bring it in. We will tell you whether we can take it and what we can offer for it.</p>
+        </div>
+      </div>
+      <div class="lg:col-5 details">
+        <img src="images/turtle.webp" alt="A ceramic turtle soup tureen, one of the gifts in our shop">
+        <table class="table table-borderless">
+          <caption class="caption-top">Kent shop hours</caption>
+          <thead><tr><th scope="col">Day</th><th scope="col">Hours</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Monday</th><td>Closed</td></tr>
+            <tr><th scope="row">Tuesday to Friday</th><td>11 am to 6 pm</td></tr>
+            <tr><th scope="row">Saturday &amp; Sunday</th><td>10 am to 4 pm</td></tr>
+          </tbody>
+        </table>
+        <figure>
+          <audio controls preload="metadata" src="audio/shop-chime.wav" aria-label="Our door chime">Music box melody</audio>
+          <figcaption>The chime above our shop door.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </main>
+  <aside class="container" aria-label="Advertisement">
+    <div class="word-count">Page word count: <span id="count"></span></div>
+    <div class="advert insurance">
+      <span class="icon shield" aria-hidden="true"></span>
+      <strong>Regressive Insurance</strong>
+      <b>Unbundle and spend</b>
+    </div>
+  </aside>
+  <footer class="container d-flex flex-wrap justify-content-between gap-3">
+    <span>© 2026 RYUG · Recycle Your Ugly Gift</span>
+    <span>Kent, Ohio</span>
+  </footer>
+</body>
+</html>

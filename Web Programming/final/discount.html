@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get a discount | RYUG</title>
+  <link rel="icon" href="images/gift.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script src="js/shop.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="container storefront" aria-label="Main">
+      <a class="brand" href="welcome.html"><span class="icon gift" aria-hidden="true"></span>RYUG</a>
+      <div class="links">
+        <a href="welcome.html">Welcome</a>
+        <a href="shop.html">Shop gifts</a>
+        <a href="history.html">Our story</a>
+        <a href="discount.html" aria-current="page">Get a discount</a>
+      </div>
+      <a href="index.html"><span class="icon user" aria-hidden="true"></span>Log in</a>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="row align-items-center justify-content-evenly gy-7">
+      <div class="md:col-5 intro">
+        <h1>Pick a <em>gift.</em></h1>
+        <p>Open one box for 5% to 30% off any gift in the shop.</p>
+        <p id="prize" role="status"></p>
+        <a href="shop.html" class="text-link">Shop gifts <span class="icon arrow" aria-hidden="true"></span></a>
+      </div>
+      <div class="md:col-6">
+        <div class="board" role="group" aria-label="Choose one of nine gifts">
+          <button type="button" aria-label="Open gift 1"><span class="face"><span class="icon gift" aria-hidden="true"></span></span><span class="back"></span></button>
+          <button type="button" aria-label="Open gift 2"><span class="face"><span class="icon gift" aria-hidden="true"></span></span><span class="back"></span></button>
+          <button type="button" aria-label="Open gift 3"><span class="face"><span class="icon gift" aria-hidden="true"></span></span><span class="back"></span></button>
+          <button type="button" aria-label="Open gift 4"><span class="face"><span class="icon gift" aria-hidden="true"></span></span><span class="back"></span></button>
+          <button type="button" aria-label="Open gift 5"><span class="face"><span class="icon gift" aria-hidden="true"></span></span><span class="back"></span></button>
+          <button type="button" aria-label="Open gift 6"><span class="face"><span class="icon gift" aria-hidden="true"></span></span><span class="back"></span></button>
+          <button type="button" aria-label="Open gift 7"><span class="face"><span class="icon gift" aria-hidden="true"></span></span><span class="back"></span></button>
+          <button type="button" aria-label="Open gift 8"><span class="face"><span class="icon gift" aria-hidden="true"></span></span><span class="back"></span></button>
+          <button type="button" aria-label="Open gift 9"><span class="face"><span class="icon gift" aria-hidden="true"></span></span><span class="back"></span></button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <aside class="container" aria-label="Advertisement">
+    <div class="word-count">Page word count: <span id="count"></span></div>
+    <div class="advert delivery">
+      <span class="icon truck" aria-hidden="true"></span>
+      <strong>Snail Mail Express</strong>
+      <span>We get there when we get there.</span>
+      <b>Free on Tuesdays</b>
+    </div>
+  </aside>
+  <footer class="container d-flex flex-wrap justify-content-between gap-3">
+    <span>© 2026 RYUG · Recycle Your Ugly Gift</span>
+    <span>Kent, Ohio</span>
+  </footer>
+</body>
+</html>

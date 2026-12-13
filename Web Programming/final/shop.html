@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop gifts | RYUG</title>
+  <link rel="icon" href="images/gift.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script src="js/shop.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="container storefront" aria-label="Main">
+      <a class="brand" href="welcome.html"><span class="icon gift" aria-hidden="true"></span>RYUG</a>
+      <div class="links">
+        <a href="welcome.html">Welcome</a>
+        <a href="shop.html" aria-current="page">Shop gifts</a>
+        <a href="history.html">Our story</a>
+        <a href="discount.html">Get a discount</a>
+      </div>
+      <a href="index.html"><span class="icon user" aria-hidden="true"></span>Log in</a>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="catalog-head d-flex flex-wrap gap-5 align-items-center justify-content-between">
+      <h1>Shop <em>gifts.</em></h1>
+      <div class="search-box" role="search">
+        <span class="icon search" aria-hidden="true"></span>
+        <input type="search" id="search" class="form-control" aria-label="Search gifts" placeholder="Search gifts">
+      </div>
+    </div>
+    <p id="no-results" role="status" hidden>No gifts match that search. Try “cat” or “jar”.</p>
+    <form id="list">
+      <div class="row row-cols-1 sm:row-cols-2 lg:row-cols-3 g-7 md:gy-12">
+        <article class="col product" id="dog">
+          <div class="picture dog"><img src="images/dog.webp" alt="A red clay dog with pointed ears and an open mouth"></div>
+          <h2>The Very Good Boy<span>$14</span></h2>
+          <p>Terracotta dog figurine. House-trained since the day he left the kiln.</p>
+          <label><input type="checkbox" class="check" value="14"> Add to gift list</label>
+        </article>
+        <article class="col product" id="cat">
+          <div class="picture cat"><img src="images/cat.webp" alt="A curled-up white cat with ginger spots"></div>
+          <h2>Five More Minutes<span>$19</span></h2>
+          <p>Porcelain sleeping cat. A desk companion with strong opinions about overtime.</p>
+          <label><input type="checkbox" class="check" value="19"> Add to gift list</label>
+        </article>
+        <article class="col product" id="turtle">
+          <div class="picture turtle"><img src="images/turtle.webp" alt="A brown ceramic turtle with a knob on its shell"></div>
+          <h2>Slow Cooker<span>$26</span></h2>
+          <p>Turtle soup tureen. Lift the shell to serve soup. No turtles in the recipe, please.</p>
+          <label><input type="checkbox" class="check" value="26"> Add to gift list</label>
+        </article>
+        <article class="col product" id="owl">
+          <div class="picture owl"><img src="images/owl.webp" alt="A blue and white owl with a crest on its chest"></div>
+          <h2>Night Shift<span>$18</span></h2>
+          <p>Owl jar. Keeps an eye on your midnight snack stash.</p>
+          <label><input type="checkbox" class="check" value="18"> Add to gift list</label>
+        </article>
+        <article class="col product" id="frog">
+          <div class="picture frog"><img src="images/frog.webp" alt="A frog-shaped brown flask with a loop handle"></div>
+          <h2>Pond Water<span>$12</span></h2>
+          <p>Frog oil flask. A little amphibian with a spout on its back.</p>
+          <label><input type="checkbox" class="check" value="12"> Add to gift list</label>
+        </article>
+        <article class="col product" id="parrot">
+          <div class="picture parrot"><img src="images/parrot.webp" alt="A green parrot with a bright red tail"></div>
+          <h2>The Eavesdropper<span>$22</span></h2>
+          <p>Porcelain parrot. Knows every family secret. Has yet to repeat one.</p>
+          <label><input type="checkbox" class="check" value="22"> Add to gift list</label>
+        </article>
+      </div>
+      <div class="summary d-flex flex-wrap gap-5 justify-content-between align-items-center">
+        <h2>Gift list</h2>
+        <output id="total">0 gifts · $0.00</output>
+        <a class="text-link" href="discount.html">Get a discount <span class="icon ticket" aria-hidden="true"></span></a>
+        <button class="btn secondary" type="reset">Clear list</button>
+      </div>
+    </form>
+  </main>
+  <aside class="container" aria-label="Advertisement">
+    <div class="word-count">Page word count: <span id="count"></span></div>
+    <div class="advert pet">
+      <span class="icon dog" aria-hidden="true"></span>
+      <strong>Good Boy Appraisals</strong>
+      <span>We sniff out the value of your antiques.</span>
+      <b>One biscuit per visit</b>
+    </div>
+  </aside>
+  <footer class="container d-flex flex-wrap justify-content-between gap-3">
+    <span>© 2026 RYUG · Recycle Your Ugly Gift</span>
+    <span>Kent, Ohio</span>
+  </footer>
+</body>
+</html>

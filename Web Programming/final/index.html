@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | RYUG</title>
+  <link rel="icon" href="images/gift.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script src="js/shop.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="container storefront" aria-label="Main">
+      <a class="brand" href="welcome.html"><span class="icon gift" aria-hidden="true"></span>RYUG</a>
+      <div class="links">
+        <a href="welcome.html">Welcome</a>
+        <a href="shop.html">Shop gifts</a>
+        <a href="history.html">Our story</a>
+        <a href="discount.html">Get a discount</a>
+      </div>
+      <a href="index.html" aria-current="page"><span class="icon user" aria-hidden="true"></span>Log in</a>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="row align-items-center justify-content-evenly gy-12 entry">
+      <div class="lg:col-6">
+        <div class="shelf" role="group" aria-label="Staff picks">
+          <div aria-live="polite">
+            <figure class="dog">
+              <img src="images/dog.webp" alt="A red clay dog with pointed ears and an open mouth">
+              <figcaption>
+                <a href="shop.html#dog">The Very Good Boy</a>
+                <span>Terracotta dog figurine</span>
+                <strong class="sticker">$14</strong>
+              </figcaption>
+            </figure>
+            <figure class="cat" hidden>
+              <img src="images/cat.webp" alt="A curled-up white cat with ginger spots">
+              <figcaption>
+                <a href="shop.html#cat">Five More Minutes</a>
+                <span>Porcelain sleeping cat</span>
+                <strong class="sticker">$19</strong>
+              </figcaption>
+            </figure>
+            <figure class="turtle" hidden>
+              <img src="images/turtle.webp" alt="A brown ceramic turtle with a knob on its shell">
+              <figcaption>
+                <a href="shop.html#turtle">Slow Cooker</a>
+                <span>Turtle soup tureen</span>
+                <strong class="sticker">$26</strong>
+              </figcaption>
+            </figure>
+            <figure class="owl" hidden>
+              <img src="images/owl.webp" alt="A blue and white owl with a crest on its chest">
+              <figcaption>
+                <a href="shop.html#owl">Night Shift</a>
+                <span>Owl jar</span>
+                <strong class="sticker">$18</strong>
+              </figcaption>
+            </figure>
+            <figure class="frog" hidden>
+              <img src="images/frog.webp" alt="A frog-shaped brown flask with a loop handle">
+              <figcaption>
+                <a href="shop.html#frog">Pond Water</a>
+                <span>Frog oil flask</span>
+                <strong class="sticker">$12</strong>
+              </figcaption>
+            </figure>
+            <figure class="parrot" hidden>
+              <img src="images/parrot.webp" alt="A green parrot with a bright red tail">
+              <figcaption>
+                <a href="shop.html#parrot">The Eavesdropper</a>
+                <span>Porcelain parrot</span>
+                <strong class="sticker">$22</strong>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="arrows">
+            <button type="button" aria-label="Previous gift"><span class="icon arrow" aria-hidden="true"></span></button>
+            <button type="button" aria-label="Next gift"><span class="icon arrow" aria-hidden="true"></span></button>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-5 login">
+        <h1>Welcome <em>in.</em></h1>
+        <p>Log in to Recycle Your Ugly Gift.</p>
+        <form id="login" action="welcome.html">
+          <label class="form-label" for="username">Username</label>
+          <input class="form-control" id="username" placeholder="Choose any username" autocomplete="username" required maxlength="40" pattern=".*\S.*">
+          <label class="form-label mt-5" for="password">Password</label>
+          <div class="position-relative">
+            <input class="form-control pe-12" type="password" id="password" placeholder="Enter password" autocomplete="current-password" required aria-describedby="hint error">
+            <button type="button" id="reveal" aria-label="Show password" aria-pressed="false"><span class="icon eye" aria-hidden="true"></span></button>
+          </div>
+          <p id="hint">Use the shop password: <strong>regift</strong></p>
+          <p id="error" role="alert"></p>
+          <button class="btn action w-100" type="submit">Log in <span class="icon arrow" aria-hidden="true"></span></button>
+        </form>
+      </div>
+    </div>
+  </main>
+  <aside class="container" aria-label="Advertisement">
+    <div class="word-count">Page word count: <span id="count"></span></div>
+    <div class="advert insurance">
+      <span class="icon shield" aria-hidden="true"></span>
+      <strong>Regressive Insurance</strong>
+      <b>Unbundle and spend</b>
+    </div>
+  </aside>
+  <footer class="container d-flex flex-wrap justify-content-between gap-3">
+    <span>© 2026 RYUG · Recycle Your Ugly Gift</span>
+    <span>Kent, Ohio</span>
+  </footer>
+</body>
+</html>
